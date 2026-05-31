@@ -1,0 +1,222 @@
+[
+  {
+    "id": "fa_cpr",
+    "title": "Cardiopulmonary Resuscitation (CPR)",
+    "description": "Critical first aid technique used in emergencies when heart rate or breathing stops.",
+    "category": "life_support",
+    "steps": [
+      "Check the scene for safety. Tap the person and shout 'Are you OK?' to check responsiveness.",
+      "Call emergency numbers (112 / 108 in India, 911 in US) immediately or ask someone else to call.",
+      "Open the airway. Gently tilt the head back and lift the chin.",
+      "Check for breathing. Listen and look for chest movements for no more than 10 seconds.",
+      "If not breathing, perform 30 chest compressions. Place hands in the center of the chest and press down 2 to 2.4 inches at a rate of 100-120 per minute.",
+      "Give 2 rescue breaths. Pinch the nose shut, seal your mouth over theirs, and blow until the chest rises.",
+      "Continue cycles of 30 compressions and 2 breaths until medical help arrives."
+    ],
+    "illustration": "🫁"
+  },
+  {
+    "id": "fa_bleeding",
+    "title": "Severe Bleeding Control",
+    "description": "How to control arterial or major venous bleeding after a road traffic accident.",
+    "category": "trauma",
+    "steps": [
+      "Put on protective gloves if available to prevent cross-contamination.",
+      "Apply direct pressure using a clean cloth, sterile dressing, or your hand directly on the wound.",
+      "Maintain continuous firm pressure. Do not remove the cloth if it gets soaked; add another layer on top.",
+      "Elevate the injured limb above heart level if possible (without causing further fracture trauma).",
+      "If bleeding doesn't stop, apply a tourniquet 2-3 inches above the wound (never directly on a joint) and note the application time.",
+      "Keep the patient warm and lying down to prevent shock."
+    ],
+    "illustration": "🩹"
+  },
+  {
+    "id": "fa_fractures",
+    "title": "Bone Fractures and Splinting",
+    "description": "Stabilizing broken limbs safely before professional medical transport arrives.",
+    "category": "trauma",
+    "steps": [
+      "Do not try to realign the bone or push a protruding bone back into the skin.",
+      "Stop any bleeding by applying pressure around the wound, not directly on the bone.",
+      "Immobilize the injured area. Apply a splint to the joints above and below the fracture.",
+      "Use padded materials (folded newspapers, cardboard, heavy sticks) secured with bandages, ties, or tape.",
+      "Check circulation below the splint. Make sure fingers or toes aren't cold or turning blue.",
+      "Apply ice packs wrapped in a cloth to reduce swelling."
+    ],
+    "illustration": "🦴"
+  },
+  {
+    "id": "fa_burns",
+    "title": "Road Rash and Thermal Burns",
+    "description": "Immediate treatment for burns and friction road rash common in motorcycle accidents.",
+    "category": "wound",
+    "steps": [
+      "Immediately cool the burn under cool running tap water for 10 to 20 minutes. Do not use ice.",
+      "Remove tight clothing, rings, or bands near the burned area before swelling starts.",
+      "Do not break blisters; this increases infection risks.",
+      "Apply a clean, loose, non-stick bandage or sterile cling wrap over the burn.",
+      "Do not apply butter, oil, toothpaste, or home remedies to the burn area."
+    ],
+    "illustration": "🔥"
+  },
+  {
+    "id": "fa_choking",
+    "title": "Choking (Heimlich Maneuver)",
+    "description": "What to do if someone is choking and their airway is completely blocked.",
+    "category": "life_support",
+    "steps": [
+      "Ask the person 'Are you choking?' If they cannot cough, speak, or breathe, act immediately.",
+      "Stand behind the person and wrap your arms around their waist.",
+      "Make a fist with one hand and place the thumb side just above the person's navel.",
+      "Grasp your fist with your other hand.",
+      "Give quick, upward abdominal thrusts as if trying to lift the person up.",
+      "Continue until the object is expelled or the person becomes unconscious."
+    ],
+    "illustration": "🗣️"
+  },
+  {
+    "id": "fa_spinal",
+    "title": "Spinal Injury Precautions",
+    "description": "Crucial handling for suspected neck or spinal injuries after severe falls or vehicle collisions.",
+    "category": "trauma",
+    "steps": [
+      "Do NOT move the person unless there is an immediate threat to life (e.g., fire, explosion risk).",
+      "Call emergency services immediately.",
+      "Hold the person's head and neck in the position in which they were found to prevent any movement.",
+      "Do not attempt to remove helmets if the person was riding a motorcycle or bicycle.",
+      "Keep the person still and calm until professional help arrives."
+    ],
+    "illustration": "🧠"
+  },
+  {
+    "id": "fa_stroke",
+    "title": "Stroke (FAST Protocol)",
+    "description": "Identifying the signs of a stroke and taking fast action.",
+    "category": "medical",
+    "steps": [
+      "Remember FAST: Face drooping, Arm weakness, Speech difficulty, Time to call emergency.",
+      "Ask the person to smile. Does one side of the face droop?",
+      "Ask the person to raise both arms. Does one arm drift downward?",
+      "Ask the person to repeat a simple phrase. Is their speech slurred or strange?",
+      "If you observe any of these signs, call emergency services immediately and note the time symptoms started."
+    ],
+    "illustration": "⏱️"
+  },
+  {
+    "id": "fa_heart_attack",
+    "title": "Suspected Heart Attack",
+    "description": "Responding to signs of a heart attack, such as severe chest pain.",
+    "category": "medical",
+    "steps": [
+      "Call emergency services immediately. Do not attempt to drive the person to the hospital yourself.",
+      "Have the person sit down, rest, and try to keep calm.",
+      "Loosen any tight clothing.",
+      "Ask if the person takes any chest pain medication (like nitroglycerin) and assist them in taking it.",
+      "If the person is fully conscious and not allergic, give them an aspirin to chew slowly.",
+      "If the person becomes unconscious and stops breathing, begin CPR."
+    ],
+    "illustration": "❤️"
+  },
+  {
+    "id": "fa_seizure",
+    "title": "Seizures / Epilepsy",
+    "description": "How to keep someone safe during an active seizure.",
+    "category": "medical",
+    "steps": [
+      "Do NOT try to hold the person down or stop their movements.",
+      "Do NOT put anything in the person's mouth.",
+      "Clear the area around the person of hard or sharp objects.",
+      "Place a soft jacket or pillow under their head if possible to prevent head injury.",
+      "Once the seizure stops, roll the person onto their side (recovery position).",
+      "Stay with the person until they are fully conscious and aware."
+    ],
+    "illustration": "🧠"
+  },
+  {
+    "id": "fa_shock",
+    "title": "Medical Shock",
+    "description": "Treating someone going into shock due to trauma, blood loss, or severe infection.",
+    "category": "medical",
+    "steps": [
+      "Call emergency services immediately.",
+      "Have the person lie down flat on their back.",
+      "Elevate their legs about 12 inches unless it causes pain or there is a suspected spinal/leg injury.",
+      "Keep the person warm and comfortable by covering them with a blanket or jacket.",
+      "Do not give the person anything to eat or drink.",
+      "If the person vomits or bleeds from the mouth, roll them onto their side."
+    ],
+    "illustration": "🥶"
+  },
+  {
+    "id": "fa_anaphylaxis",
+    "title": "Severe Allergic Reaction (Anaphylaxis)",
+    "description": "Treating life-threatening allergic reactions to food, insect stings, or medication.",
+    "category": "medical",
+    "steps": [
+      "Ask if the person has an epinephrine auto-injector (EpiPen) and help them use it if needed.",
+      "Inject the medication into the outer thigh.",
+      "Call emergency services immediately, even if symptoms start to improve.",
+      "Have the person lie down flat and elevate their legs.",
+      "If breathing becomes difficult, help the person sit up.",
+      "If the person becomes unconscious and stops breathing, begin CPR."
+    ],
+    "illustration": "🐝"
+  },
+  {
+    "id": "fa_head_trauma",
+    "title": "Head Trauma & Concussion",
+    "description": "First aid for head injuries caused by accidents, falls, or sports.",
+    "category": "trauma",
+    "steps": [
+      "Have the person stop all activity and sit or lie down.",
+      "Apply a cold compress or ice pack wrapped in a cloth to the injured area to reduce swelling.",
+      "Monitor for signs of severe injury: prolonged confusion, repeated vomiting, unequal pupils, or loss of consciousness.",
+      "Do not move the person if you suspect a neck or spinal injury.",
+      "If severe signs are present, call emergency services immediately."
+    ],
+    "illustration": "🤕"
+  },
+  {
+    "id": "fa_poisoning",
+    "title": "Poisoning",
+    "description": "Immediate steps to take if someone swallows, inhales, or touches a toxic substance.",
+    "category": "medical",
+    "steps": [
+      "Remove the person from the source of the poison (e.g., move to fresh air if inhaled).",
+      "Do NOT try to induce vomiting unless instructed to do so by a poison control expert.",
+      "Call your local Poison Control Center or emergency services immediately.",
+      "If the poison spilled on skin or clothes, remove the clothing and rinse the skin with water for 15-20 minutes.",
+      "If the person is unconscious or having difficulty breathing, call for an ambulance immediately."
+    ],
+    "illustration": "☠️"
+  },
+  {
+    "id": "fa_amputation",
+    "title": "Severe Trauma and Amputation",
+    "description": "Handling severe traumatic injuries and severed body parts.",
+    "category": "trauma",
+    "steps": [
+      "Apply direct, firm pressure to the stump to control life-threatening bleeding. Use a tourniquet if bleeding cannot be controlled.",
+      "Call emergency services immediately.",
+      "Recover the amputated part if possible.",
+      "Rinse the amputated part gently with clean water. Do not scrub.",
+      "Wrap the amputated part in a sterile or clean cloth.",
+      "Place the wrapped part in a sealed plastic bag, then place that bag in a container with ice and water. Do NOT place the part directly on ice."
+    ],
+    "illustration": "🚑"
+  },
+  {
+    "id": "fa_eye_injury",
+    "title": "Eye Injuries",
+    "description": "Treating chemical splashes, foreign objects, or trauma to the eye.",
+    "category": "wound",
+    "steps": [
+      "Do NOT rub the eye.",
+      "For chemical splashes: immediately flush the eye with clean, lukewarm water for at least 15-20 minutes.",
+      "For a foreign object: if it is floating on the surface, try to flush it out with water. Do not try to remove objects that are embedded.",
+      "For a blow to the eye: gently apply a cold compress to reduce pain and swelling. Do not put pressure on the eye itself.",
+      "Seek medical evaluation for any significant eye injury."
+    ],
+    "illustration": "👁️"
+  }
+]

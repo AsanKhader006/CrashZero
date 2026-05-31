@@ -1,0 +1,173 @@
+[
+  {
+    "id": "srv_hosp_apollo",
+    "name": "Apollo Proton Cancer Centre & Trauma Care",
+    "type": "hospital",
+    "latitude": 12.9734,
+    "longitude": 80.2443,
+    "phone": "+91 44 3333 4444",
+    "address": "100 Feet Road, Taramani, Chennai, Tamil Nadu 600113",
+    "rating": 4.8,
+    "hours": {
+      "mon_sun": "24 Hours"
+    },
+    "facilities": ["ICU", "Trauma Care", "Ambulance", "Cardiology", "24x7 Pharmacy"],
+    "languages": ["English", "Tamil", "Hindi"],
+    "country": "IN",
+    "region": "Tamil Nadu",
+    "city": "Chennai",
+    "last_updated": 1779600000000
+  },
+  {
+    "id": "srv_hosp_fortis",
+    "name": "Fortis Malar Hospital",
+    "type": "hospital",
+    "latitude": 13.0118,
+    "longitude": 80.2520,
+    "phone": "+91 44 4248 1200",
+    "address": "No. 52, 1st Main Rd, Gandhi Nagar, Adyar, Chennai, Tamil Nadu 600020",
+    "rating": 4.6,
+    "hours": {
+      "mon_sun": "24 Hours"
+    },
+    "facilities": ["Emergency Room", "ICU", "Ambulance", "Blood Bank", "Pediatric Care"],
+    "languages": ["English", "Tamil", "Hindi"],
+    "country": "IN",
+    "region": "Tamil Nadu",
+    "city": "Chennai",
+    "last_updated": 1779600000000
+  },
+  {
+    "id": "srv_hosp_kauvery",
+    "name": "Kauvery Hospital",
+    "type": "hospital",
+    "latitude": 13.0319,
+    "longitude": 80.2505,
+    "phone": "+91 44 4000 6000",
+    "address": "No. 81, TTK Road, Alwarpet, Chennai, Tamil Nadu 600018",
+    "rating": 4.7,
+    "hours": {
+      "mon_sun": "24 Hours"
+    },
+    "facilities": ["Emergency Room", "Cardiac Unit", "Neuro Surgery", "Trauma Ward"],
+    "languages": ["English", "Tamil", "Telugu", "Hindi"],
+    "country": "IN",
+    "region": "Tamil Nadu",
+    "city": "Chennai",
+    "last_updated": 1779600000000
+  },
+  {
+    "id": "srv_pol_guindy",
+    "name": "Guindy Police Station",
+    "type": "police",
+    "latitude": 13.0092,
+    "longitude": 80.2131,
+    "phone": "+91 44 2235 0100",
+    "address": "Mount Road, Guindy, Chennai, Tamil Nadu 600032",
+    "rating": 4.2,
+    "hours": {
+      "mon_sun": "24 Hours"
+    },
+    "facilities": ["Highway Patrol", "Traffic Control", "Crime Prevention"],
+    "languages": ["Tamil", "English"],
+    "country": "IN",
+    "region": "Tamil Nadu",
+    "city": "Chennai",
+    "last_updated": 1779600000000
+  },
+  {
+    "id": "srv_pol_adyar",
+    "name": "Adyar Police Station (J-1)",
+    "type": "police",
+    "latitude": 13.0068,
+    "longitude": 80.2562,
+    "phone": "+91 44 2491 0100",
+    "address": "Lattice Bridge Rd, Adyar, Chennai, Tamil Nadu 600020",
+    "rating": 4.3,
+    "hours": {
+      "mon_sun": "24 Hours"
+    },
+    "facilities": ["Patrol Vehicles", "Women Helpdesk", "L&O Desk"],
+    "languages": ["Tamil", "English"],
+    "country": "IN",
+    "region": "Tamil Nadu",
+    "city": "Chennai",
+    "last_updated": 1779600000000
+  },
+  {
+    "id": "srv_amb_express",
+    "name": "Express Ambulance Services Chennai",
+    "type": "ambulance",
+    "latitude": 13.0125,
+    "longitude": 80.2201,
+    "phone": "+91 98402 12345",
+    "address": "Guindy Industrial Estate, Chennai, Tamil Nadu 600032",
+    "rating": 4.9,
+    "hours": {
+      "mon_sun": "24 Hours"
+    },
+    "facilities": ["ICU Ambulance", "Oxygen Supply", "Basic Life Support (BLS)"],
+    "languages": ["English", "Tamil"],
+    "country": "IN",
+    "region": "Tamil Nadu",
+    "city": "Chennai",
+    "last_updated": 1779600000000
+  },
+  {
+    "id": "srv_tow_sai",
+    "name": "Sri Sai Towing Service 24/7",
+    "type": "towing",
+    "latitude": 12.9812,
+    "longitude": 80.2223,
+    "phone": "+91 99622 99622",
+    "address": "Velachery Main Road, Velachery, Chennai, Tamil Nadu 600042",
+    "rating": 4.5,
+    "hours": {
+      "mon_sun": "24 Hours"
+    },
+    "facilities": ["Flatbed Towing", "Hydraulic Lift", "Two-Wheeler Towing", "Accident Recovery"],
+    "languages": ["Tamil", "English"],
+    "country": "IN",
+    "region": "Tamil Nadu",
+    "city": "Chennai",
+    "last_updated": 1779600000000
+  },
+  {
+    "id": "srv_punc_velach",
+    "name": "Velachery Multi-brand Puncture Works",
+    "type": "puncture",
+    "latitude": 12.9754,
+    "longitude": 80.2215,
+    "phone": "+91 98845 98845",
+    "address": "100 Feet Bypass Road, Velachery, Chennai, Tamil Nadu 600042",
+    "rating": 4.4,
+    "hours": {
+      "mon_sun": "06:00 AM - 11:30 PM"
+    },
+    "facilities": ["Tubeless Repair", "Tyre Inflation", "Wheel Alignment", "Mobile Assistance"],
+    "languages": ["Tamil", "Hindi"],
+    "country": "IN",
+    "region": "Tamil Nadu",
+    "city": "Chennai",
+    "last_updated": 1779600000000
+  },
+  {
+    "id": "srv_show_hyundai",
+    "name": "Hyundai Service & Showroom Guindy",
+    "type": "showroom",
+    "latitude": 13.0130,
+    "longitude": 80.2180,
+    "phone": "+91 44 2235 4567",
+    "address": "Mount Road, Guindy, Chennai, Tamil Nadu 600032",
+    "rating": 4.6,
+    "hours": {
+      "mon_sat": "09:00 AM - 07:00 PM"
+    },
+    "facilities": ["Authorized Service", "Spare Parts", "Crash Diagnostics"],
+    "languages": ["English", "Tamil", "Hindi"],
+    "country": "IN",
+    "region": "Tamil Nadu",
+    "city": "Chennai",
+    "last_updated": 1779600000000
+  }
+]

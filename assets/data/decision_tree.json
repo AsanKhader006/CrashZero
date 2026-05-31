@@ -1,0 +1,14 @@
+{
+  "keywords": {
+    "bleeding": "Apply direct pressure to the wound with a clean cloth. Elevate the injured area if possible. Do not remove the cloth if it becomes soaked; add more layers on top.",
+    "burn": "Cool the burn under cool (not cold) running water for at least 10 minutes. Do not apply ice, butter, or ointments. Loosely cover with a sterile, non-fluffy dressing.",
+    "choking": "If the person is coughing, encourage them to continue. If they cannot breathe, cough, or speak, give 5 back blows followed by 5 abdominal thrusts (Heimlich maneuver).",
+    "unconscious": "Check for breathing. If they are breathing, place them in the recovery position. If not breathing, begin CPR immediately (30 chest compressions followed by 2 rescue breaths).",
+    "fracture": "Keep the injured area completely still. Do not try to realign the bone. Support the injury with a splint or sling. Apply a cold pack wrapped in a cloth to reduce swelling.",
+    "heart attack": "Have the person sit down, rest, and try to keep calm. Loosen any tight clothing. If they are prescribed nitroglycerin, help them take it. If they are not allergic, have them chew one adult aspirin.",
+    "seizure": "Protect them from injury by clearing the area of hard or sharp objects. Place something soft under their head. Do not hold them down or put anything in their mouth. Time the seizure.",
+    "poison": "Do not induce vomiting unless told to do so by a poison control center. Try to identify what they took and how much. Keep them calm and still.",
+    "shock": "Lay the person down and elevate their legs and feet slightly, unless you suspect a head, neck, or back injury. Keep them warm and comfortable. Do not give them anything to eat or drink.",
+    "default": "I am operating in offline mode. For immediate life-threatening emergencies, please call your local emergency number immediately. Follow basic ABCs: Airway, Breathing, Circulation."
+  }
+}
